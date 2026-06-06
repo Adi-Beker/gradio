@@ -88,7 +88,7 @@ To learn more about sharing your demo, read our dedicated guide on [sharing your
 
 ## An Overview of Gradio
 
-So far, we've been discussing the `Interface` class, which is a high-level class that lets you build demos quickly with Gradio. But what else does Gradio include?
+So far, we've been discussing the `Interface` class, which is a high-level class that lets you build demos quickly with Gradio. Gradio offers a few levels of complexity depending on how much control you need: `gr.Interface` for quickly wrapping a function in a UI, `gr.Blocks` for building more customized applications, and `gr.Server` for using Gradio's backend with a custom frontend. But what else does Gradio include?
 
 ### Custom Demos with `gr.Blocks`
 

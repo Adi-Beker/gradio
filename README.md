@@ -144,7 +144,7 @@ To learn more about sharing your demo, read our dedicated guide on [sharing your
 
 ### An Overview of Gradio
 
-So far, we've been discussing the `Interface` class, which is a high-level class that lets you build demos quickly with Gradio. But what else does Gradio include?
+So far, we've been discussing the `Interface` class, which is a high-level class that lets you build demos quickly with Gradio. Gradio offers a few levels of complexity depending on how much control you need: `gr.Interface` for quickly wrapping a function in a UI, `gr.Blocks` for building more customized applications, and `gr.Server` for using Gradio's backend with a custom frontend. But what else does Gradio include?
 
 #### Custom Demos with `gr.Blocks`
 
@@ -163,7 +163,7 @@ That's the gist of the core `gradio` Python library, but Gradio is actually so m
 * [Gradio Python Client](https://www.gradio.app/guides/getting-started-with-the-python-client) (`gradio_client`): query any Gradio app programmatically in Python.
 * [Gradio JavaScript Client](https://www.gradio.app/guides/getting-started-with-the-js-client) (`@gradio/client`): query any Gradio app programmatically in JavaScript.
 * [Hugging Face Spaces](https://huggingface.co/spaces): the most popular place to host Gradio applications — for free!
-* [Server mode](https://www.gradio.app/guides/server-mode) (`gradio.Server`): build a custom frontend with Gradio's backend — queue, streaming, MCP, ZeroGPU, and Spaces hosting included.
+* [Server mode](https://www.gradio.app/guides/server-mode) (`gradio.Server`): build a completely custom frontend using only Gradio's backend (queue, streaming, MCP, ZeroGPU, and Spaces hosting included).
 
 ### What's Next?
 
